@@ -1,6 +1,6 @@
 #informações da locadora
 filmes = [ "Guardiões da galáxia" , "A cinco passos de você" , "Harry Potter" , "Creed" , "As branquelas"] 
-#
+
 filmesAlugados = []
 
 client = []
